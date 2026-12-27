@@ -5,8 +5,5 @@ task:
   - bioprobench_ord
   - bioprobench_err
   - bioprobench_gen
-aggregate_metric_list:
-  - metric: acc
-    weight_by_size: true
 metadata:
   version: 1.0
