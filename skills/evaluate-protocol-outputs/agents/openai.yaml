@@ -1,4 +1,4 @@
 interface:
-  display_name: "Evaluate Protocol Outputs"
-  short_description: "Score scientific procedure predictions with reusable metrics"
-  default_prompt: "Use $evaluate-protocol-outputs to evaluate my procedural model prediction file."
+  display_name: "BioProBench Protocol Evaluator & Verifier"
+  short_description: "Score scientific procedure predictions and verify wet-lab protocol safety/quantities"
+  default_prompt: "Use $evaluate-protocol-outputs to verify my biological protocol steps and evaluate prediction metrics."
